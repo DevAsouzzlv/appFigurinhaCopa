@@ -34,11 +34,11 @@ document.addEventListener('DOMContentLoaded', () => {
     // Pré-carregamento de Ativos Visuais Oficiais
     const logoWorldCup = new Image();
     // URL estável contendo o escudo oficial 2026 recortado (fundo transparente)
-    logoWorldCup.src = 'img/icon-copa.png';
+    logoWorldCup.src = './img/icon-copa.png';
  
     const stadiumBackground = new Image();
     // URL estável com a imagem de um estádio de futebol vibrante e lotado
-    stadiumBackground.src = 'img/estadio-ch.jpg';
+    stadiumBackground.src = './img/estadio-ch.jpg';
  
     // Garante a re-renderização assim que os assets externos forem baixados
     logoWorldCup.onload = renderSticker;
